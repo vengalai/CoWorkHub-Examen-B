@@ -69,3 +69,6 @@ INSERT INTO booking_items (id, booking_id, service_id, quantity, applied_unit_pr
 INSERT INTO booking_items (id, booking_id, service_id, quantity, applied_unit_price) VALUES (7, 6, 2, 1, 30.00);
 INSERT INTO booking_items (id, booking_id, service_id, quantity, applied_unit_price) VALUES (8, 10, 1, 1, 50.00);
 INSERT INTO booking_items (id, booking_id, service_id, quantity, applied_unit_price) VALUES (9, 13, 3, 3, 15.00);
+
+INSERT INTO incidents (booking_id, type, description, created_at) VALUES (6, 'EQUIPMENT', 'El proyector pierde la imagen.', CURRENT_TIMESTAMP);
+INSERT INTO incidents (booking_id, type, description, created_at) VALUES (11, 'CLEANING', 'La mesa necesita limpieza.', CURRENT_TIMESTAMP);
